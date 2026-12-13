@@ -19,6 +19,10 @@ import { fileURLToPath } from 'node:url';
 import { buildDossier } from './vendor/makefun-game.ts';
 import { DOSSIER_MAX_BYTES, DOSSIER_MAX_IMAGES, DossierError, GAME_PATH_MAX_BYTES, INDEX_HTML_MAX_BYTES, type DossierCaps } from './vendor/makefun-game.ts';
 
+// Memancing di Danau Senja — entrypoint version, authored for this entry (not kit starter).
+const GAME_VERSION = '1.0.0-fishing';
+console.log(`Memancing di Danau Senja ${GAME_VERSION} — building dossier`);
+
 const here = fileURLToPath(new URL('.', import.meta.url));
 const out = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 
